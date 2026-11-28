@@ -1,0 +1,22 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Layered vs inverted dependencies">
+<defs>
+<marker id="dd-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="d-arrow"/></marker>
+<marker id="dd-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="d-arrow-accent"/></marker>
+</defs>
+<text x="150" y="24" text-anchor="middle" class="d-text">Layered</text>
+<rect x="50" y="44" width="200" height="58" rx="12" class="d-box"/><text x="150" y="78" text-anchor="middle" class="d-text">Presentation</text>
+<rect x="50" y="144" width="200" height="58" rx="12" class="d-box"/><text x="150" y="178" text-anchor="middle" class="d-text">Business</text>
+<rect x="50" y="244" width="200" height="58" rx="12" class="d-bad"/><text x="150" y="278" text-anchor="middle" class="d-text">Data / DB</text>
+<line x1="150" y1="102" x2="150" y2="142" class="d-line" marker-end="url(#dd-a)"/>
+<line x1="150" y1="202" x2="150" y2="242" class="d-line" marker-end="url(#dd-a)"/>
+<text x="262" y="228" class="d-sub">rules depend on storage</text>
+<text x="570" y="24" text-anchor="middle" class="d-text">Hexagonal / Onion / Clean</text>
+<rect x="400" y="44" width="150" height="50" rx="12" class="d-box"/><text x="475" y="74" text-anchor="middle" class="d-text">Web adapter</text>
+<rect x="590" y="44" width="150" height="50" rx="12" class="d-box"/><text x="665" y="74" text-anchor="middle" class="d-text">DB adapter</text>
+<rect x="430" y="144" width="280" height="58" rx="12" class="d-green"/><text x="570" y="170" text-anchor="middle" class="d-text">Application</text><text x="570" y="190" text-anchor="middle" class="d-sub">owns the interfaces (ports)</text>
+<rect x="430" y="244" width="280" height="58" rx="12" class="d-accent"/><text x="570" y="278" text-anchor="middle" class="d-text">Domain</text>
+<line x1="475" y1="94" x2="520" y2="142" class="d-line-accent" marker-end="url(#dd-b)"/>
+<line x1="665" y1="94" x2="620" y2="142" class="d-line-accent" marker-end="url(#dd-b)"/>
+<line x1="570" y1="202" x2="570" y2="242" class="d-line-accent" marker-end="url(#dd-b)"/>
+<text x="580" y="226" class="d-sub">depends on nothing</text>
+</svg>

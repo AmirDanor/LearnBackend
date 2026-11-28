@@ -1,0 +1,18 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hexagonal architecture">
+<defs>
+<marker id="hx-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="d-arrow-accent"/></marker>
+</defs>
+<polygon points="250,40 510,40 600,170 510,300 250,300 160,170" class="d-accent" opacity=".55"/>
+<text x="380" y="140" text-anchor="middle" class="d-text">Application</text><text x="380" y="162" text-anchor="middle" class="d-sub">use cases</text>
+<rect x="300" y="182" width="160" height="58" rx="12" class="d-accent"/><text x="380" y="216" text-anchor="middle" class="d-text">Domain</text>
+<rect x="20" y="60" width="130" height="44" rx="10" class="d-box"/><text x="85" y="87" text-anchor="middle" class="d-text">HTTP</text>
+<rect x="20" y="150" width="130" height="44" rx="10" class="d-box"/><text x="85" y="177" text-anchor="middle" class="d-text">CLI</text>
+<rect x="20" y="240" width="130" height="44" rx="10" class="d-box"/><text x="85" y="267" text-anchor="middle" class="d-text">Tests</text>
+<rect x="610" y="60" width="130" height="44" rx="10" class="d-box"/><text x="675" y="87" text-anchor="middle" class="d-text">Database</text>
+<rect x="610" y="150" width="130" height="44" rx="10" class="d-box"/><text x="675" y="177" text-anchor="middle" class="d-text">Payments API</text>
+<rect x="610" y="240" width="130" height="44" rx="10" class="d-box"/><text x="675" y="267" text-anchor="middle" class="d-text">Message queue</text>
+<g class="d-line-accent"><line x1="150" y1="82" x2="238" y2="100" marker-end="url(#hx-a)"/><line x1="150" y1="172" x2="200" y2="172" marker-end="url(#hx-a)"/><line x1="150" y1="262" x2="238" y2="240" marker-end="url(#hx-a)"/>
+<line x1="610" y1="82" x2="522" y2="100" marker-end="url(#hx-a)"/><line x1="610" y1="172" x2="560" y2="172" marker-end="url(#hx-a)"/><line x1="610" y1="262" x2="522" y2="240" marker-end="url(#hx-a)"/></g>
+<text x="85" y="320" text-anchor="middle" class="d-sub">driving adapters (call us)</text>
+<text x="675" y="320" text-anchor="middle" class="d-sub">driven adapters (we call them)</text>
+</svg>

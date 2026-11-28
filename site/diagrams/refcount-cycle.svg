@@ -1,0 +1,15 @@
+<svg viewBox="0 0 760 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reference counting and cycles">
+<defs><marker id="rc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="d-arrow"/></marker>
+<marker id="rc-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="d-arrow-accent"/></marker></defs>
+<text x="190" y="24" text-anchor="middle" class="d-text">Normal: count hits 0, freed instantly</text>
+<rect x="30" y="60" width="90" height="44" rx="10" class="d-box"/><text x="75" y="87" text-anchor="middle" class="d-text">name a</text>
+<rect x="250" y="50" width="130" height="64" rx="12" class="d-accent"/><text x="315" y="78" text-anchor="middle" class="d-text">object</text><text x="315" y="98" text-anchor="middle" class="d-sub">refcount = 1</text>
+<line x1="120" y1="82" x2="248" y2="82" class="d-line-accent" marker-end="url(#rc-b)"/>
+<text x="190" y="150" text-anchor="middle" class="d-sub">del a: count 0, memory released</text>
+<text x="570" y="24" text-anchor="middle" class="d-text">Cycle: counts never reach 0</text>
+<rect x="470" y="60" width="100" height="64" rx="12" class="d-bad"/><text x="520" y="88" text-anchor="middle" class="d-text">x</text><text x="520" y="108" text-anchor="middle" class="d-sub">refcount 1</text>
+<rect x="640" y="60" width="100" height="64" rx="12" class="d-bad"/><text x="690" y="88" text-anchor="middle" class="d-text">y</text><text x="690" y="108" text-anchor="middle" class="d-sub">refcount 1</text>
+<path d="M570 78 C600 60 610 60 638 78" class="d-line" marker-end="url(#rc-a)"/><path d="M640 106 C610 126 600 126 572 106" class="d-line" marker-end="url(#rc-a)"/>
+<text x="605" y="170" text-anchor="middle" class="d-sub">Nothing else points at them, yet each keeps the other alive.</text>
+<text x="605" y="192" text-anchor="middle" class="d-sub">The cyclic GC detects and frees these.</text>
+</svg>

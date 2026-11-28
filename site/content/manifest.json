@@ -1,0 +1,213 @@
+{
+  "title": "Backend Handbook",
+  "title_he": "מדריך הבקאנד",
+  "tagline": "Architecture, design and Python internals, explained with code that actually runs.",
+  "tagline_he": "ארכיטקטורה, תכנון ופנימיות של פייתון, מוסברים עם קוד שבאמת רץ.",
+  "sections": [
+    {
+      "id": "start",
+      "title": "Start here",
+      "title_he": "מתחילים כאן",
+      "description": "How to use this site, and what “generic code” means.",
+      "description_he": "איך משתמשים באתר, ומה זה “קוד גנרי”.",
+      "topics": [
+        {
+          "id": "how-to-use",
+          "title": "How this site works",
+          "title_he": "איך האתר עובד",
+          "summary": "Pages, runnable examples, how to add a topic.",
+          "summary_he": "דפים, דוגמאות שרצות, ואיך מוסיפים נושא.",
+          "featured": true
+        },
+        {
+          "id": "generic-code",
+          "title": "What is “generic” code?",
+          "title_he": "מהו קוד “גנרי”?",
+          "summary": "Interfaces, generics, registries: change by adding, not editing.",
+          "summary_he": "ממשקים, גנריקס ורגיסטרי: משנים על ידי הוספה ולא עריכה."
+        }
+      ],
+      "icon": "🚀",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "architecture",
+      "title": "Architecture",
+      "title_he": "ארכיטקטורה",
+      "description": "Ways to organize a backend. Every example solves the same problem: placing an order.",
+      "description_he": "דרכים לארגן בקאנד. כל הדוגמאות פותרות את אותה בעיה: ביצוע הזמנה.",
+      "topics": [
+        {
+          "id": "overview",
+          "title": "Overview & how to choose",
+          "title_he": "סקירה ואיך לבחור",
+          "summary": "The map, and the one idea behind all of them.",
+          "summary_he": "המפה, והרעיון האחד שמאחורי כולן.",
+          "featured": true
+        },
+        {
+          "id": "layered",
+          "title": "Layered (N-tier)",
+          "title_he": "שכבות (Layered)",
+          "summary": "The default. Simple, and where it hurts.",
+          "summary_he": "ברירת המחדל. פשוט, ואיפה זה כואב."
+        },
+        {
+          "id": "hexagonal",
+          "title": "Hexagonal (ports & adapters)",
+          "title_he": "משושה (פורטים ואדפטרים)",
+          "summary": "Core in the middle, the world plugs in.",
+          "summary_he": "הליבה באמצע, העולם מתחבר אליה."
+        },
+        {
+          "id": "onion",
+          "title": "Onion",
+          "title_he": "בצל (Onion)",
+          "summary": "Hexagonal's concentric-rings cousin.",
+          "summary_he": "בן הדוד של המשושה, בטבעות קונצנטריות."
+        },
+        {
+          "id": "clean",
+          "title": "Clean Architecture",
+          "title_he": "ארכיטקטורה נקייה",
+          "summary": "Use cases, boundaries, presenters.",
+          "summary_he": "תרחישי שימוש, גבולות ופרזנטרים."
+        },
+        {
+          "id": "vertical-slice",
+          "title": "Vertical slice",
+          "title_he": "פרוסות אנכיות",
+          "summary": "Organize by feature, not by layer.",
+          "summary_he": "מארגנים לפי פיצ׳ר ולא לפי שכבה."
+        },
+        {
+          "id": "cqrs",
+          "title": "CQRS",
+          "title_he": "CQRS",
+          "summary": "Separate models for writes and reads.",
+          "summary_he": "מודלים נפרדים לכתיבה ולקריאה."
+        },
+        {
+          "id": "deployment-styles",
+          "title": "Monolith, modular monolith, microservices",
+          "title_he": "מונוליט, מונוליט מודולרי, מיקרו-שירותים",
+          "summary": "Architecture vs. deployment.",
+          "summary_he": "ארכיטקטורה מול פריסה."
+        }
+      ],
+      "icon": "🏛️",
+      "color": "#7c9cff"
+    },
+    {
+      "id": "ddd",
+      "title": "Domain-Driven Design",
+      "title_he": "Domain-Driven Design",
+      "description": "Modeling complex business logic.",
+      "description_he": "מידול של לוגיקה עסקית מורכבת.",
+      "topics": [
+        {
+          "id": "strategic",
+          "title": "Strategic DDD",
+          "title_he": "DDD אסטרטגי",
+          "summary": "Ubiquitous language, bounded contexts, context maps.",
+          "summary_he": "שפה משותפת, הקשרים תחומים ומפות הקשרים."
+        },
+        {
+          "id": "tactical",
+          "title": "Tactical DDD",
+          "title_he": "DDD טקטי",
+          "summary": "Entities, value objects, aggregates, domain events.",
+          "summary_he": "ישויות, אובייקטי ערך, אגרגטים ואירועי דומיין."
+        }
+      ],
+      "icon": "🧩",
+      "color": "#c792ea"
+    },
+    {
+      "id": "distributed",
+      "title": "Events & Cloud",
+      "title_he": "אירועים וענן",
+      "description": "Systems that communicate by messages or run on demand.",
+      "description_he": "מערכות שמתקשרות בהודעות או רצות לפי דרישה.",
+      "topics": [
+        {
+          "id": "event-driven",
+          "title": "Event-driven architecture",
+          "title_he": "ארכיטקטורה מבוססת אירועים",
+          "summary": "Events, brokers, outbox, idempotency, sagas.",
+          "summary_he": "אירועים, ברוקרים, outbox, אידמפוטנטיות וסאגות."
+        },
+        {
+          "id": "serverless",
+          "title": "Serverless",
+          "title_he": "סרברלס",
+          "summary": "Functions, cold starts, statelessness, when not to.",
+          "summary_he": "פונקציות, cold start, חוסר מצב, ומתי לא להשתמש."
+        }
+      ],
+      "icon": "⚡",
+      "color": "#4fd1c5"
+    },
+    {
+      "id": "python",
+      "title": "Python deep dive",
+      "title_he": "צלילה עמוקה לפייתון",
+      "description": "Concurrency, parallelism, and what is under the hood.",
+      "description_he": "קונקרנטיות, מקביליות, ומה קורה מתחת למכסה המנוע.",
+      "topics": [
+        {
+          "id": "concurrency-overview",
+          "title": "Concurrency vs parallelism",
+          "title_he": "קונקרנטיות מול מקביליות",
+          "summary": "Threads, asyncio, processes: pick by bottleneck.",
+          "summary_he": "תהליכונים, asyncio, תהליכים: בוחרים לפי צוואר הבקבוק.",
+          "featured": true
+        },
+        {
+          "id": "asyncio",
+          "title": "asyncio in practice",
+          "title_he": "asyncio בפועל",
+          "summary": "Event loop, TaskGroup, semaphores, timeouts.",
+          "summary_he": "לולאת אירועים, TaskGroup, סמפורים וטיימאאוטים."
+        },
+        {
+          "id": "gil",
+          "title": "The GIL",
+          "title_he": "ה-GIL",
+          "summary": "What it is, why it exists, free-threaded Python.",
+          "summary_he": "מה זה, למה הוא קיים, ופייתון ללא GIL."
+        },
+        {
+          "id": "cpython-internals",
+          "title": "CPython & the interpreter",
+          "title_he": "CPython והמפרש",
+          "summary": "Source → bytecode → eval loop.",
+          "summary_he": "קוד מקור ← בייטקוד ← לולאת הערכה."
+        },
+        {
+          "id": "memory-gc",
+          "title": "Memory & garbage collection",
+          "title_he": "זיכרון ואיסוף זבל",
+          "summary": "Refcounts, cycles, slots, weakrefs.",
+          "summary_he": "ספירת הפניות, מעגלים, slots ו-weakrefs."
+        },
+        {
+          "id": "packaging",
+          "title": "pip, venv & packaging",
+          "title_he": "pip, venv וחבילות",
+          "summary": "What installing a package really does.",
+          "summary_he": "מה באמת קורה כשמתקינים חבילה."
+        },
+        {
+          "id": "libraries",
+          "title": "Helpful libraries",
+          "title_he": "ספריות שימושיות",
+          "summary": "A curated map of the ecosystem.",
+          "summary_he": "מפה נבחרת של האקוסיסטם."
+        }
+      ],
+      "icon": "🐍",
+      "color": "#a5e075"
+    }
+  ]
+}

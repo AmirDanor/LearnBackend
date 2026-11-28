@@ -1,0 +1,16 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GIL timeline">
+<text x="20" y="24" class="d-text">CPU-bound threads: they take turns</text>
+<text x="20" y="66" class="d-sub">Thread A</text><text x="20" y="106" class="d-sub">Thread B</text>
+<rect x="90" y="48" width="120" height="26" rx="5" class="d-accent"/><rect x="210" y="88" width="120" height="26" rx="5" class="d-green"/>
+<rect x="330" y="48" width="120" height="26" rx="5" class="d-accent"/><rect x="450" y="88" width="120" height="26" rx="5" class="d-green"/>
+<rect x="570" y="48" width="120" height="26" rx="5" class="d-accent"/>
+<rect x="90" y="88" width="120" height="26" rx="5" class="d-box" opacity=".5"/><rect x="210" y="48" width="120" height="26" rx="5" class="d-box" opacity=".5"/>
+<rect x="330" y="88" width="120" height="26" rx="5" class="d-box" opacity=".5"/><rect x="450" y="48" width="120" height="26" rx="5" class="d-box" opacity=".5"/>
+<text x="90" y="138" class="d-sub">Only the thread holding the GIL runs Python. Total time is about the same as sequential.</text>
+<text x="20" y="190" class="d-text">I/O-bound threads: waiting releases the GIL</text>
+<text x="20" y="232" class="d-sub">Thread A</text><text x="20" y="272" class="d-sub">Thread B</text>
+<rect x="90" y="214" width="30" height="26" rx="5" class="d-accent"/><rect x="120" y="214" width="330" height="26" rx="5" class="d-box" stroke-dasharray="5 4"/><rect x="450" y="214" width="30" height="26" rx="5" class="d-accent"/>
+<rect x="120" y="254" width="30" height="26" rx="5" class="d-green"/><rect x="150" y="254" width="330" height="26" rx="5" class="d-box" stroke-dasharray="5 4"/><rect x="480" y="254" width="30" height="26" rx="5" class="d-green"/>
+<text x="260" y="232" class="d-sub">waiting for network (no GIL needed)</text>
+<text x="90" y="312" class="d-sub">Waits overlap, so 2 threads take about as long as 1. That is why threads help I/O.</text>
+</svg>

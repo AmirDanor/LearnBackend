@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Backend Handbook</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    /* Apply saved theme/language before first paint (no flash). */
+    try {
+      var h = document.documentElement;
+      h.dataset.theme = localStorage.getItem("theme") || "dark";
+      var l = localStorage.getItem("lang") || "en";
+      h.lang = l; h.dir = l === "he" ? "rtl" : "ltr";
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <aside id="sidebar">
+    <a class="brand" href="#/"><span class="logo">{ }</span><span id="brand-text">Backend Handbook</span></a>
+    <input id="filter" type="search" autocomplete="off">
+    <nav id="nav"></nav>
+  </aside>
+  <div id="scrim"></div>
+  <div class="page">
+    <header class="topbar">
+      <button id="menu-btn" class="icon-btn" aria-label="Menu">☰</button>
+      <div id="crumb" class="crumb"></div>
+      <div class="spacer"></div>
+      <button id="lang-btn" class="pill" title="Language"></button>
+      <button id="theme-btn" class="icon-btn" title="Theme"></button>
+    </header>
+    <div id="progress"><div></div></div>
+    <main id="content"><p>Loading…</p></main>
+  </div>
+  <script src="assets/i18n.js"></script>
+  <script src="assets/highlight.js"></script>
+  <script src="assets/markdown.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

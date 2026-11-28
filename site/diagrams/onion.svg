@@ -1,0 +1,14 @@
+<svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Onion architecture rings">
+<defs><marker id="on-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="d-arrow-accent"/></marker></defs>
+<circle cx="260" cy="190" r="175" class="d-box"/>
+<circle cx="260" cy="205" r="135" class="d-green"/>
+<circle cx="260" cy="220" r="95" class="d-warn"/>
+<circle cx="260" cy="238" r="52" class="d-accent"/>
+<text x="260" y="34" text-anchor="middle" class="d-text">4 Infrastructure</text>
+<text x="260" y="98" text-anchor="middle" class="d-text">3 Application services</text>
+<text x="260" y="160" text-anchor="middle" class="d-text">2 Domain services</text>
+<text x="260" y="236" text-anchor="middle" class="d-text">1 Domain</text><text x="260" y="254" text-anchor="middle" class="d-sub">model</text>
+<line x1="470" y1="70" x2="470" y2="300" class="d-line-accent" marker-end="url(#on-a)"/>
+<text x="490" y="170" class="d-text">Dependencies</text><text x="490" y="192" class="d-text">point inward</text>
+<text x="490" y="226" class="d-sub">Outer rings know the inner ones.</text><text x="490" y="246" class="d-sub">Inner rings never know the outer.</text>
+</svg>
