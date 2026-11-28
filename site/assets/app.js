@@ -80,6 +80,7 @@
   }
 
   async function route() {
+    window.TTS && window.TTS.stop();
     document.body.classList.remove("menu-open");
     const key = location.hash.replace(/^#\//, "");
     const idx = flat.findIndex((t) => keyOf(t) === key);
@@ -100,6 +101,7 @@
         `<div class="done-row"><button class="done-btn ${done.has(key) ? "on" : ""}" data-done="${key}">${done.has(key) ? T().done : T().markDone}</button></div>` +
         `<div class="pager">${link(prev, T().prev, "prv", rtl ? ["", " →"] : ["← ", ""])}${link(next, T().next, "nxt", rtl ? ["← ", ""] : ["", " →"])}</div>`;
       document.title = `${tr(t, "title")} · ${tr(manifest, "title")}`;
+      window.TTS && window.TTS.mount(el, fallback ? "en" : lang, T());
     } catch (e) {
       el.innerHTML = `<h1>${T().missing}</h1><p>${e.message} — <code>content/${t.section.id}/${t.id}.md</code></p>`;
     }

@@ -10,6 +10,8 @@ window.I18N = {
     notTranslated: "This page isn't translated yet. Showing the English version.",
     callouts: { idea: "Key idea", analogy: "Think of it like this", warn: "Watch out", try: "Try it", remember: "Remember" },
     quiz: "Check your understanding", correct: "Correct!", wrong: "Not quite.", score: (a, b) => `${a} / ${b} correct`,
+    listen: "Listen", pause: "Pause", resume: "Resume", stop: "Stop", speed: "Speed", codeSkip: "Code example.",
+    noVoice: (l) => `No ${l === "he" ? "Hebrew" : "English"} voice is installed on this device. Add one in Windows: Settings → Time & language → Speech.`,
     copy: "copy", copied: "copied", theme: "Toggle theme", missing: "Could not load this page",
   },
   he: {
@@ -20,6 +22,8 @@ window.I18N = {
     notTranslated: "דף זה טרם תורגם. מוצגת הגרסה באנגלית.",
     callouts: { idea: "הרעיון המרכזי", analogy: "תחשבו על זה ככה", warn: "שימו לב", try: "נסו בעצמכם", remember: "כדאי לזכור" },
     quiz: "בדקו את ההבנה", correct: "נכון!", wrong: "לא בדיוק.", score: (a, b) => `${a} / ${b} נכונות`,
+    listen: "האזנה", pause: "השהיה", resume: "המשך", stop: "עצירה", speed: "מהירות", codeSkip: "דוגמת קוד.",
+    noVoice: (l) => `לא מותקן במחשב קול ${l === "he" ? "בעברית" : "באנגלית"}. אפשר להוסיף ב-Windows: הגדרות ← זמן ושפה ← דיבור.`,
     copy: "העתק", copied: "הועתק", theme: "החלפת ערכת נושא", missing: "לא ניתן לטעון את הדף",
   },
 };

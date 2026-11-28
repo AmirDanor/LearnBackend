@@ -188,6 +188,13 @@ figure.diagram figcaption { margin-top: 10px; text-align: center; color: var(--m
 .pager .nxt { text-align: end; }
 .banner { padding: 10px 14px; border-radius: 10px; background: color-mix(in srgb, var(--c-warn) 14%, var(--surface)); color: var(--fg-soft); font-size: 14px; margin-bottom: 14px; }
 
+/* ---------- Listen (TTS) ---------- */
+.tts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 22px; }
+.tts .pill { height: 34px; }
+.tts button.pill { border-color: color-mix(in srgb, var(--accent) 50%, var(--line)); color: var(--accent); font-weight: 600; }
+.tts-msg { color: var(--c-warn); font-size: 13.5px; flex-basis: 100%; }
+.speaking { background: color-mix(in srgb, var(--accent) 14%, transparent); border-radius: 6px; box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 14%, transparent); }
+
 /* ---------- Mobile ---------- */
 #scrim { display: none; }
 @media (max-width: 900px) {
