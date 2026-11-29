@@ -57,7 +57,7 @@
       let m = lines[i].match(/^@include\s+(\S+)\s*$/);
       if (m) {
         try {
-          const res = await fetch("/" + m[1]);
+          const res = await fetch(m[1]);
           if (!res.ok) throw new Error(res.status);
           const text = await res.text();
           lines[i] = "```" + langOf(m[1]) + " title=" + m[1].replace(/^examples\//, "") + "\n" + text.replace(/\n$/, "") + "\n```";
