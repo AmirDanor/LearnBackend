@@ -6,7 +6,7 @@
   const manifest = await (await fetch("content/manifest.json")).json();
   const flat = manifest.sections.flatMap((s) => s.topics.map((t) => ({ ...t, section: s })));
 
-  let lang = safe(() => localStorage.getItem("lang"), "en") || "en";
+  let lang = safe(() => localStorage.getItem("lang"), null) || ((navigator.language || "").toLowerCase().indexOf("he") === 0 ? "he" : "en");
   if (!window.I18N[lang]) lang = "en";
   const done = new Set(safe(() => JSON.parse(localStorage.getItem("done") || "[]"), []));
 
